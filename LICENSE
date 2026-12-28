@@ -1,0 +1,46 @@
+Academic Non-Commercial License
+
+Copyright (C) 2026 Wonkyeong Jang, Woong-Hee Shin, and Korea University College of Medicine.
+All rights reserved.
+
+1. Grant of License (Academic and Non-Commercial Use Only)
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+SIREN, including its source code, trained models, and associated documentation
+files (the "Software"), to use, copy, modify, merge, and distribute the Software
+strictly for non-commercial purposes, including academic research, teaching,
+education, and personal non-commercial study, subject to the following
+conditions:
+
+  a. The above copyright notice and this license notice shall be included in all
+     copies or substantial portions of the Software.
+  b. Any redistributed or modified versions of the Software must clearly indicate
+     any changes made and must remain subject to the non-commercial restrictions
+     of this license.
+  c. Any academic publication, presentation, or report that uses the Software
+     should provide appropriate attribution or citation to SIREN and its authors.
+
+2. Prohibition of Commercial Use
+Commercial use of the Software, in whole or in part, is strictly prohibited
+without prior written permission or a separate commercial license from the
+copyright holders. "Commercial use" includes, but is not limited to:
+
+  a. Selling, sublicensing, or distributing the Software (or derivative works)
+     for monetary compensation or other commercial advantage;
+  b. Using the Software in any commercial product, commercial service, SaaS,
+     API, or internal business operation intended for commercial gain;
+  c. Using the Software or its outputs to develop, train, deploy, or operate
+     commercial systems or drug discovery pipelines for commercial entities.
+
+3. Third-Party Components
+Third-party libraries, pretrained models (such as RiNALMo and ChemBERTa), and
+datasets referenced or used by the Software remain subject to their respective
+licenses.
+
+4. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
